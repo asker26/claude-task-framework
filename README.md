@@ -70,7 +70,9 @@ Copy the included skills to your global Claude skills directory:
 cp -r skills/* ~/.claude/skills/
 ```
 
-This gives you `/refactor`, `/opib`, `/list-prs`, `/summ`, `/efnpm`, `/team-lead`, `/docs-lookup`, `/isolate`, and `/ctf-clean` (agent-workspace janitor) as slash commands in Claude Code.
+This gives you `/refactor`, `/opib`, `/list-prs`, `/summ`, `/efnpm`, `/team-lead`, `/docs-lookup`, `/isolate`, `/ctf-clean` (agent-workspace janitor), and `/product-audit` as slash commands in Claude Code.
+
+`/product-audit <product, URL or screen>` walks a running product and its competitors in a real browser and writes a ranked report on how to make it better, with mockups. It needs Playwright, and hands deeper passes to `ui-ux-pro-max` and [emilkowalski/skills](https://github.com/emilkowalski/skills) when those are installed.
 
 The interactive development workflow uses the external **superpowers** skills (see below) instead of the old `/feature` and `/bugfix` mega-skills.
 
